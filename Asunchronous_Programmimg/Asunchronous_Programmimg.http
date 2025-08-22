@@ -1,0 +1,6 @@
+@Asunchronous_Programmimg_HostAddress = http://localhost:5243
+
+GET {{Asunchronous_Programmimg_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
